@@ -17,6 +17,7 @@ Tämä on harjoitustyön etusivu
 * JoniLaari
 * Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+*[Asiakasprofiili](asiakasprofiiliX)
 
 
 
