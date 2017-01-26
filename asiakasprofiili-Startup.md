@@ -4,6 +4,6 @@
 
 * 4 kpl 24-26 -vuotiaita vastavalmistuneita maistereita.
 
-* Brittiläisiä ja amerikkalaisia, olivat kandivaiheessa vaihtareina Jyväskylässä jonne tulivat myöhemmin tekemään maisterinopintonsa.
+* Kaksi brittiä, saksalainen ja amerikkalainen, olivat kandivaiheessa vaihtareina Jyväskylässä jonne tulivat myöhemmin tekemään maisterinopintonsa.
 
 * Mahdollisia projektialihankkijoita.
