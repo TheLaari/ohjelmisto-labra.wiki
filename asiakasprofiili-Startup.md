@@ -6,9 +6,11 @@
 
 * Kaksi brittiä, saksalainen ja amerikkalainen, olivat kandivaiheessa vaihtareina Jyväskylässä jonne tulivat myöhemmin tekemään maisterinopintonsa.
 
-* Pitivät paljon laneja yhdessä opiskeluaikana
+* Pitivät paljon laneja yhdessä opiskeluaikana.
 
-* Perustivat valmistuttuaan Jyväskylään pelialan startup-yrityksen
+* Perustivat valmistuttuaan Jyväskylään pelialan startup-yrityksen.
+
+* Asuvat Jyväskylässä, kaksi kämppiksinä ja loput yksinään.
 
 ###Ryhmä/segmentti
 
