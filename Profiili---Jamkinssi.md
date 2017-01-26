@@ -8,3 +8,5 @@
 
 * Asuu perheineen Ristonmaalla.
 
+###Ryhmä/segmentti
+Mahdollinen alihankkija/ohjauksen tarjoaja
